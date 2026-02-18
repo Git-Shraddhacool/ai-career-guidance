@@ -47,7 +47,7 @@ def create_table():
                 """)
             conn.commit()
 
-        st.write("✅ Table 'users' is ready")
+        #st.write("✅ Table 'users' is ready")
 
     except Exception as e:
         st.error(f"❌ Error creating table: {e}")
@@ -70,3 +70,4 @@ def insert_users(name, mobile, email, career):
 
     except Exception as e:
         st.error(f"❌ Error inserting data: {e}")
+
